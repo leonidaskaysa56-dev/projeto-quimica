@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ChemData | Tabela Periódica</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">Cd</span>
+            <h1>ChemData</h1>
+        </div>
+
+        <p>Tabela Periódica Interativa</p>
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+            <h2>Explore os elementos químicos</h2>
+            <p>
+                Pesquise, filtre e descubra informações sobre os
+                118 elementos da tabela periódica.
+            </p>
+        </section>
+
+        <section class="controls">
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Pesquisar por nome, símbolo ou número..."
+            >
+
+            <select id="categoryFilter">
+                <option value="all">Todas as famílias</option>
+                <option value="Alkali metal">Metais alcalinos</option>
+                <option value="Alkaline earth metal">Metais alcalino-terrosos</option>
+                <option value="Transition metal">Metais de transição</option>
+                <option value="Post-transition metal">Outros metais</option>
+                <option value="Metalloid">Semimetais</option>
+                <option value="Nonmetal">Outros não metais</option>
+                <option value="Halogen">Halogênios</option>
+                <option value="Noble gas">Gases nobres</option>
+                <option value="Lanthanide">Lantanídeos</option>
+                <option value="Actinide">Actinídeos</option>
+            </select>
+
+            <button id="favoritesButton">
+                Mostrar favoritos
+            </button>
+
+        </section>
+
+        <section class="legend">
+            <span class="legend-item alkali">Alcalinos</span>
+            <span class="legend-item alkaline">Alcalino-terrosos</span>
+            <span class="legend-item transition">Transição</span>
+            <span class="legend-item metalloid">Semimetais</span>
+            <span class="legend-item nonmetal">Não metais</span>
+            <span class="legend-item halogen">Halogênios</span>
+            <span class="legend-item noble">Gases nobres</span>
+            <span class="legend-item lanthanide">Lantanídeos</span>
+            <span class="legend-item actinide">Actinídeos</span>
+        </section>
+
+        <section class="periodic-table" id="periodicTable">
+            <p class="loading">Carregando elementos...</p>
+        </section>
+
+        <section class="details" id="details">
+            <h2>Informações do elemento</h2>
+            <p>Selecione um elemento para visualizar seus detalhes.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Projeto ChemData | Desenvolvido para fins educacionais</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>
